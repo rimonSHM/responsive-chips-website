@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Sidebar Menu | CodingNepal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">CHIPS</a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li>
+                        <a href="#home" class="nav__link active-link">Home</a>
+                    </li>
+                    <li>
+                        <a href="#favorites" class="nav__link">Favorites</a>
+                    </li>
+                    <li>
+                        <a href="#care" class="nav__link">Care</a>
+                    </li>
+                    <li>
+                        <a href="#products" class="nav__link">Products</a>
+                    </li>
+                    <li>
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- Close button -->
+                 <div class="nav__close" id="nav-close">
+                    <i class="fa-solid fa-xmark"></i>
+                 </div>
+
+                 <div class="nav__social">
+                    <a href="#" target="_blank" class="nav__social__link">
+                       <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#" target="_blank" class="nav__social__link">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" target="_blank" class="nav__social__link">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                 </div>
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle">
+               <i class="fa-solid fa-sliders"></i>
+            </div>
+        </nav>
+    </header>
+
+    <!--============= MAIN==========-->
+    <main class="main">
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <div class="home__data">
+                    <h1 class="home__title">SNACK <br> WITH NO <br> LIMITS</h1>
+
+                    <p class="home__description">
+                        When you are hungry and don`t have time to cook, snacks are the perfect solution always propare for midday hunger.
+                    </p>
+                    <img src="https://icons.veryicon.com/png/o/food--drinks/fresh-1/meat-4.png" alt="image" class="home__meat">
+
+                    <div class="home__buttons">
+                        <a href="#" class="button">Snack Now</a>
+                        <a href="#" class=" button button__ghost">But Now</a>
+                    </div>
+                </div>
+
+                <div class="home__images">
+                     <div class="home__circle">
+                        <div class="home__subcircle"></div>
+                     </div>
+
+                     <img src="https://png.pngtree.com/png-clipart/20250416/original/pngtree-crispy-potato-chips-bag-icon-vector-png-image_20704899.png" alt="image" class="home__img">
+
+                     <img src="https://wallpapers.com/images/hd/potato-chips-spillingfrom-bag-77oet6y5hdi9m2b8.jpg" alt="image" class="home__chips-1">
+                     <img src="https://www.pngmart.com/files/16/Potato-Lays-Chips-PNG-File.png" alt="image" class="home__chips-2">
+                     <img src="https://pngimg.com/d/potato_chips_PNG60.png" alt="image" class="home__chips-3">
+                     <img src="https://png.pngtree.com/png-clipart/20231210/original/pngtree-fresh-tomatoes-isolated-on-white-delicious-photo-png-image_13808135.png" alt="image" class="home__tomato-1">
+                     <img src="https://static.vecteezy.com/system/resources/thumbnails/041/491/392/small/ai-generated-tomato-png.png" alt="image" class="home__tomato-2">
+                     <img src="https://image.similarpng.com/file/similarpng/original-picture/2021/05/Realistic-Green-leaf-isolated-premium-vector-PNG.png" alt="image" class="home__leaf"> 
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--============== FAVORITES===========-->
+    <section class="favorite section" id="favorites"> 
+        <div class="favorites__container container grid">
+            <div class="favorites__data">
+                <h2 class="section__title">DISCOVER YOUR <br> FAVORIRE FLAVORS</h2>
+
+                <p class="favorites__dscription">
+                    Try some exotic flavvors or delicious toppings. we have collected some delicions snack recipes from around the world for you.
+                </p>
+
+                <img src="https://icons.iconarchive.com/icons/google/noto-emoji-food-drink/512/32377-cheese-wedge-icon.png" alt="image" class="favorites__cheese-1">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/013/923/866/small/cheese-with-triangular-pieces-free-png.png" alt="image" class="favorites__cheese-2">
+            </div>
+
+            <div class="favorites__swiper swiper">
+                <div class="swiper-wrapper">
+                    <article class="favorites__swiper swiper-slide">
+                        <img src="https://png.pngtree.com/png-clipart/20250415/original/pngtree-potato-chips-packet-png-image_20816691.png" alt="image" class="favorites__img">
+
+                        <img src="https://www.pngkey.com/png/full/29-292079_spring-leaf-transparent-png-clip-art-image-leaf.png" alt="image" class="favorites__leaf-1">
+                        <img src="https://marketplace.canva.com/_OjBM/MAEXhI_OjBM/1/tl/canva-green-leaf-icon-MAEXhI_OjBM.png" alt="image" class="favorites__leaf-2">
+                    </article>
+
+                    <article class="favorites__swiper swiper-slide">
+                        <img src="https://png.pngtree.com/png-clipart/20250120/original/pngtree-chinese-introduction-of-lays-potato-chips-png-image_20294143.png" alt="image" class="favorites__img">
+
+                        <img src="https://www.pngkey.com/png/full/29-292079_spring-leaf-transparent-png-clip-art-image-leaf.png" alt="image" class="favorites__leaf-1">
+                        <img src="https://marketplace.canva.com/_OjBM/MAEXhI_OjBM/1/tl/canva-green-leaf-icon-MAEXhI_OjBM.png" alt="image" class="favorites__leaf-2">
+                    </article>
+
+                    <article class="favorites__swiper swiper-slide">
+                        <img src="https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=1080/da/cms-assets/cms/product/d142587a-9582-41fe-b8c5-c054a189f89b.png" alt="image" class="favorites__img">
+
+                        <img src="https://www.pngkey.com/png/full/29-292079_spring-leaf-transparent-png-clip-art-image-leaf.png" alt="image" class="favorites__leaf-1">
+                        <img src="https://marketplace.canva.com/_OjBM/MAEXhI_OjBM/1/tl/canva-green-leaf-icon-MAEXhI_OjBM.png" alt="image" class="favorites__leaf-2">
+                    </article>
+                </div>
+            </div>
+
+          
+        </div>
+    </section>
+
+
+
+    <section class="care section" id="care">
+    <h2 class="section__title">ENJOY AND TAKE <br> CARE OF YOUR HEALTH</h2>
+
+    <div class="care__container containerrid">
+        <ul class="care__list">
+            <li class="care__item">
+                <i class="fa-solid fa-seedling"></i>
+                <p>
+                    The potatoes used to make our snacks are grown and harvested 100% organically.
+                </p>
+            </li>
+
+            <li class="care__item">
+                <i class="fa-solid fa-fire"></i>
+                <p>
+                    We fry the potatoes using natural vegetable oil for better care.
+                </p>
+            </li>
+
+            <li class="care__item">
+                <i class="fa-solid fa-heart"></i>
+                <p>
+                    The potatoes are not processed; once cleaned, they are cooked without preservatives.
+                </p>
+            </li>
+
+            <li class="care__item">
+                <i class="fa-solid fa-hand-holding-heart"></i>
+                <p>
+                    They contain fewer calories and less fat for good health.
+                </p>
+            </li>
+        </ul>
+
+        <img
+            src="https://png.pngtree.com/png-clipart/20240219/original/pngtree-fried-bowl-of-potato-chips-png-image_14357233.png"
+            alt="Potato chips"
+            class="care__img"
+        >
+    </div>
+</section>
+
+
+        <!-- ===================== BANNER=============== -->
+
+        <section class="banner">
+            <div class="banner__container">
+                <ul class="banner__list">
+                    <li class="banner__item">
+                        <i class="fa-solid fa-leaf"></i>
+                        <span>GOOD FOR NATURE</span>
+                    </li>
+
+                     <li class="banner__item">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                        <span>LOW CALORIES</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- =================== PRODUCTS==================== -->
+
+        <section class="products section" id="products">
+            <h2 class="section__title">BEST SELLING <br> PRODUCT</h2>
+
+            <div class="products__container container">
+                <div class="products__content grid">
+                    <article class="products__card">
+                        <img src="https://www.sunchips.com/sites/sunchips.com/files//styles/product_thumbnail/public/2025-10/25_SUNC_VIS_3dRender_HC.png?itok=HZFV0mrm" alt="image" class="products__img">
+
+                        <span class="products__subtitle">Crab</span>
+                        <h2 class="products__title">Chips</h2>
+
+                        <span class="products__price">$8</span>
+
+                        <button class="products__button">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </button>
+                    </article>
+
+                    <article class="products__card">
+                        <img src="https://www.sunchips.com/sites/sunchips.com/files//styles/product_thumbnail/public/2025-10/25_SUNC_VIS_3dRender_GS.png?itok=GtaKt-FC" alt="image" class="products__img">
+
+                        <span class="products__subtitle">Cheese</span>
+                        <h2 class="products__title">Chips</h2>
+
+                        <span class="products__price">$5</span>
+
+                        <button class="products__button">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </button>
+                    </article>
+
+                    <article class="products__card">
+                        <img src="https://www.sunchips.com/sites/sunchips.com/files//styles/product_thumbnail/public/2025-10/25_SUNC_VIS_3dRender_FO.png?itok=NLePV1Bw" alt="image" class="products__img">
+
+                        <span class="products__subtitle">BBQ</span>
+                        <h2 class="products__title">Chips</h2>
+
+                        <span class="products__price">$6</span>
+
+                        <button class="products__button">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </button>
+                    </article>
+
+                    <article class="products__card">
+                        <img src="https://www.sunchips.com/sites/sunchips.com/files//styles/product_thumbnail/public/2025-10/25_SUNC_VIS_3dRender_BBQ.png?itok=5czgd0Bv" alt="image" class="products__img">
+
+                        <span class="products__subtitle">Hot</span>
+                        <h2 class="products__title">Chips</h2>
+
+                        <span class="products__price">$5</span>
+
+                        <button class="products__button">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </button>
+                    </article>
+
+                    <article class="products__card">
+                        <img src="https://images.gopuff.com/blob/gopuffcatalogstorageprod/catalog-images-container/resize/cf/version=1_2,format=auto,fit=scale-down,width=800,height=800/beb0d912-2b7a-42db-99ec-79b43ad103ea.png" alt="image" class="products__img">
+
+                        <span class="products__subtitle">Mix</span>
+                        <h2 class="products__title">Chips</h2>
+
+                        <span class="products__price">$10</span>
+
+                        <button class="products__button">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </button>
+                    </article>
+                </div>
+
+
+                 
+            </div>
+        </section>
+
+        <!--============== CONTACT==================-->
+        <section class="contact section" id="contact">
+            <div class="contact__container container">
+                <h2 class="section__title">CONTACT US TO <br> EAT CHIPS</h2>
+
+                <div class="contact__content grid">
+                    <div class="contact__data grid">
+                        <div>
+                            <h3 class="contact__title">Write to us</h3>
+
+                            <div class="contact__social">
+                                <a href="" target="_blank">
+                                   <i class="fa-brands fa-whatsapp"></i>
+                                </a>
+                                <a href="" target="_blank">
+                                   <i class="fa-brands fa-facebook-messenger"></i> 
+                                </a>
+                                <a href="" target="_blank">
+                                    <i class="fa-solid fa-at"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div>
+                            <h3 class="contact__title">Call us</h3>
+
+                            <address class="contact__info"> +00-981-4751-321 <br> +22-12457 </address>
+                        </div>
+
+                        <div>
+                            <h3 class="contact__title">Find us here</h3>
+
+                            <address class="contact__info">
+                                Lima - sun City - peru <br> 
+                                Av. Moon #2451
+                            </address>
+                        </div>
+                    </div>
+                   
+                    <img src="https://png.pngtree.com/png-vector/20241025/ourmid/pngtree-happy-man-with-arms-crossed-confidently-smiling-showing-pride-and-a-png-image_14167131.png" alt="image" class="contact__img">
+                </div>
+
+            </div>
+        </section>
+
+       <!-- ====================== FOOTER============== -->
+
+       <footer class="footer">
+        <div class="footer__container container grid">
+            <a href="#" class="footer__logo">CHIPS</a>
+
+            <div class="footer__content grid">
+                <a href="#" class="footer__link">Terms & Agreements</a>
+                <a href="#" class="footer__link">Privacy Policy</a>
+
+                <span class="footer__copy">
+                    &#174; All Rights Reserved By Bedimcode
+                </span>
+            </div>
+        </div>
+       </footer>
+
+    
+    <script src="mina.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+</body>
+</html>
+
+     
